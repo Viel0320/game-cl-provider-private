@@ -203,17 +203,15 @@ pr:
   proxies: &1
   - "🚀 节点选择"
   - "🔯 美国故转"
-  - "🔯 香港故转"
+  - "🔯 港台故转"
   - "🔯 日本故转"
   - "♻️ 低价节点"
-  - "🇭🇰 香港节点"
+  - "🇭🇰 港台节点"
   - "🇯🇵 日本节点"
   - "🇺🇲 美国节点"
   - "🚀 备用应急"
   - "🌐 全部节点"
   - 全球直连
-
-
 exclude-filter-list: 剩余流量|距离下次重置剩余|套餐到期|跳转域名{请勿连接}|邀请好友|关注频道|收费就说明被骗了
 proxy-groups:
 - name: "🚀 节点选择"
@@ -223,9 +221,9 @@ proxy-groups:
   - "♻️ 低价节点"
   - "🇺🇲 美国节点"
   - "🇯🇵 日本节点"
-  - "🇭🇰 香港节点"
+  - "🇭🇰 港台节点"
   - "🔯 美国故转"
-  - "🔯 香港故转"
+  - "🔯 港台故转"
   - "🔯 日本故转"
   - "🌐 全部节点"
   - 全球直连
@@ -278,6 +276,7 @@ proxy-groups:
   proxies:
   - "🚀 节点选择"
   - "🌐 全部节点"
+  - "🚀 备用应急"
   - 全球直连
 - name: "🎯 全球直连"
   type: select
@@ -301,10 +300,10 @@ proxy-groups:
   type: select
   include-all: true
   filter: "(?i)日|jp|japan|🇯🇵"
-- name: "🇭🇰 香港节点"
+- name: "🇭🇰 港台节点"
   type: select
   include-all: true
-  filter: "(?i)港|hk|hongkong|hong kong|🇭🇰"
+  filter: "(?i)港|hk|hongkong|hong kong|🇭🇰|台|tw|taiwan|tai wan|🇹🇼"
 - name: "🚀 备用应急"
   type: select
   include-all: true
@@ -316,19 +315,19 @@ proxy-groups:
   include-all: true
   tolerance: 20
   interval: 300
-  filter: "(?=.*(美|US|(?i)States|America))^((?!(港|台|韩|新|日)).)*$"
+  filter: "(?=.*(美|US|(?i)States|America|🇺🇸))^((?!(港|台|韩|新|日)).)*$"
 - name: "🔯 日本故转"
   type: fallback
   include-all: true
   tolerance: 20
   interval: 300
-  filter: "(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美)).)*$"
-- name: "🔯 香港故转"
+  filter: "(?=.*(日|JP|(?i)Japan|🇯🇵))^((?!(港|台|韩|新|美)).)*$"
+- name: "🔯 港台故转"
   type: fallback
   include-all: true
   tolerance: 20
   interval: 300
-  filter: "(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美)).)*$"
+  filter: "(?=.*(港|HK|(?i)Hong|🇭🇰|台|tw|tai|🇹🇼))^((?!(日|韩|新|深|美)).)*$"
 - name: "♻️ 低价节点"
   type: select
   include-all: true
@@ -343,7 +342,7 @@ rules:
   - RULE-SET,GoogleFCM,🎯 全球直连
   - RULE-SET,bt,🎯 全球直连,no-resolve
   - RULE-SET,pt,🎯 全球直连,no-resolve
-  - RULE-SET,1pr,🚀 节点选择
+  - RULE-SET,1pr,🎮 游戏平台
   - RULE-SET,private_ip,🎯 全球直连,no-resolve
   - RULE-SET,private_domain,🎯 全球直连
   - RULE-SET,speedtest_domain,✈️ Speedtest
