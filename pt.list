@@ -111,6 +111,7 @@ DOMAIN,time.windows.com
 
 DOMAIN-SUFFIX,fcapp.run
 DOMAIN-SUFFIX,cnyiot.com
+DOMAIN-SUFFIX,stardesk.net
 
 IP-CIDR,58.63.233.2/32,no-resolve
 IP-CIDR,58.63.233.3/32,no-resolve
